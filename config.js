@@ -1,0 +1,1 @@
+window.JO_SB={url:"https://klkrswdwrvpnhgzovtar.supabase.co",key:"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imtsa3Jzd2R3cnZwbmhnem92dGFyIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY3NTQ3MjAsImV4cCI6MjExMjMzMDcyMH0.hNrWZ8in1ia3OjNzqowWz6c_DyCw_Vk4g8lVqBOL4Q8",email:"painel@sorveteriadajo.com.br"};
